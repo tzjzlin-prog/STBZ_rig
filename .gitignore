@@ -1,0 +1,62 @@
+# Native and 3ds Max SDK build outputs
+*.obj
+*.o
+*.dll
+*.exe
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.pch
+*.dlo
+*.dlm
+*.dlu
+*.dlr
+*.dlt
+*.gup
+.vs/
+*.user
+*.suo
+Debug/
+Release/
+build/
+dist/
+
+# Unreal Engine generated files
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.venv/
+
+# Local credentials
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Scenes, meshes, animations and backups
+*.max
+*.max.bak
+*.fbx
+*.abc
+*.psk
+*.pskx
+*.psa
+*.blend
+*.blend1
+*.glb
+*.gltf
+*.usd
+*.usda
+*.usdc
+*.usdz
+*.uasset
+*.umap
+autoback/

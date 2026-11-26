@@ -1,0 +1,5 @@
+name "BodyFace Rig"
+version 1
+run "install.ms"
+drop "install.ms"
+clear temp on MAX exit
